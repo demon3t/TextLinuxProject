@@ -1,4 +1,4 @@
-﻿namespace TextLinuxProject
+﻿namespace TsxtLinuxProject
 {
     internal class Program
     {
